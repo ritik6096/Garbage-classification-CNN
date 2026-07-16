@@ -1,0 +1,12 @@
+ologies Used
+- Python
+- PyTorch
+- Torchvision
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-leary matplotlib seaborn scikit-learn jupyter
+```
+
+## Author
+**Ritik Ravindra Patel**
